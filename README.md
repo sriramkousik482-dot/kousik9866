@@ -14,6 +14,7 @@ The monitor scrolls my recent commit messages; the shelf holds a book for each l
 
 <div align="center">
 
+
 </div>
 
 <img src="./profile-activity.svg" alt="Contribution activity over the last 28 weeks, 1-day current streak, 8-day best streak, 576 contributions this year." width="100%">
