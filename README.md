@@ -6,17 +6,13 @@
 
 The monitor scrolls my recent commit messages; the shelf holds a book for each language I use.
 
-[GitHub](https://github.com/teja866)
+[GitHub](https://github.com/sriramkousik482-dot)
 
-<img src="./profile-about.svg" alt="About: B V B S N D S Gnana Teja, Computer Science Engineering student at K L University, working on coding-solutions; 0 followers, 24 repositories, 0 stars." width="100%">
+<img src="./profile-about.svg" alt="About: SRIRAM KOUSIK SRIPATHI, Computer Science Engineering student at K L University, working on coding-solutions,Aspiring data analysts and working on real world problems on datasets and making them into an insightfull information; with intresting repositories,." width="100%">
 
-<img src="./profile-stats.svg" alt="556 commits, 1 pull request, 0 stars, 8-day best contribution streak." width="100%">
-
-<img src="./profile-projects.svg" alt="Projects: SOAPROJECT, a CinePass movie booking app, and teja866, this GitHub profile README." width="100%">
+<img src="./profile-stats.svg" alt="556 commits, 1 pull request, 0 stars, 10-day best contribution streak." width="100%">
 
 <div align="center">
-
-[SOAPROJECT](https://github.com/teja866/SOAPROJECT) · [Profile repository](https://github.com/teja866/teja866)
 
 </div>
 
